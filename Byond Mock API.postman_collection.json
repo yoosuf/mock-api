@@ -1,0 +1,338 @@
+{
+	"info": {
+		"_postman_id": "4426ab44-df27-49e6-81a8-be8a32aa2bcc",
+		"name": "Byond Mock API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41998"
+	},
+	"item": [
+		{
+			"name": "Authenticate",
+			"item": [
+				{
+					"name": "Login",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Me",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "User List",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/users",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Users",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/users",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/users",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "People",
+			"item": [
+				{
+					"name": "People List",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/people",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"people"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Search People",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/people",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"people"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All People",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/people",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"people"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/people/1",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"people",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Locations",
+			"item": [
+				{
+					"name": "Location List",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/locations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"locations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Search Location",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/locations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"locations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get  All Location",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/locations",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"locations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/locations/232323",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"locations",
+								"232323"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Orders",
+			"item": [
+				{
+					"name": "Create Order",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"purchaser\": \"individual\",\n    \"timing\": \"pre-need\",\n    \"location_purchase\": \"true\",\n    \"issue_date\": \"29/10/2025\",\n    \"exp_date\": \"29/12/2025\",\n    \"user_id\": 123232323,\n    \"customers\": [\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        },\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        }\n    ],\n    \"location\": [],\n    \"holdersOfRights\": [\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        }\n    ],\n    \"items\": [\n        {\n            \"id\": \"R-103\",\n            \"category\": \"location\"\n        },\n        {\n            \"id\": \"R-103\",\n            \"category\": \"location\"\n        }\n    ],\n    \"payment\": {\n        \"method\": \"full_cash\",\n        \"total\": \"8000\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/orders",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Partial Update Order",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"purchaser\": \"individual\",\n    \"timing\": \"pre-need\",\n    \"location_purchase\": \"true\",\n    \"issue_date\": \"29/10/2025\",\n    \"exp_date\": \"29/12/2025\",\n    \"user_id\": 123232323,\n    \"customers\": [\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        },\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        }\n    ],\n    \"location\": [],\n    \"holdersOfRights\": [\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        }\n    ],\n    \"items\": [\n        {\n            \"id\": \"R-103\",\n            \"category\": \"location\"\n        },\n        {\n            \"id\": \"R-103\",\n            \"category\": \"location\"\n        }\n    ],\n    \"payment\": {\n        \"method\": \"full_cash\",\n        \"total\": \"8000\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/orders/55352c87-89e5-4acb-bacc-a5afe6985c46",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders",
+								"55352c87-89e5-4acb-bacc-a5afe6985c46"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Full Update Order",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"purchaser\": \"individual\",\n    \"timing\": \"pre-need\",\n    \"location_purchase\": \"true\",\n    \"issue_date\": \"29/10/2025\",\n    \"exp_date\": \"29/12/2025\",\n    \"user_id\": 123232323,\n    \"customers\": [\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        },\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        }\n    ],\n    \"location\": [],\n    \"holdersOfRights\": [\n        {\n            \"id\": 12121212123,\n            \"name\": \"Peterson Walkings\",\n            \"email\": \"demo@gmail.com\",\n            \"phone\": \"2324353545\",\n            \"address\": \"23234 demoedned demond\",\n            \"ref\": \"232323233\"\n        }\n    ],\n    \"items\": [\n        {\n            \"id\": \"R-103\",\n            \"category\": \"location\"\n        }\n    ],\n    \"payment\": {\n        \"method\": \"full_cash\",\n        \"total\": \"8000\"\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/orders/55352c87-89e5-4acb-bacc-a5afe6985c46",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders",
+								"55352c87-89e5-4acb-bacc-a5afe6985c46"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Order By ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/orders/55352c87-89e5-4acb-bacc-a5afe6985c46",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"orders",
+								"55352c87-89e5-4acb-bacc-a5afe6985c46"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
